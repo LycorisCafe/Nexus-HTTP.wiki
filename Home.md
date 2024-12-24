@@ -51,4 +51,4 @@ https://www.oracle.com/java/technologies/downloads/)
 
 ---
 
-[01. Package Structure & Basic Server Configuration >](01.-Package-Structure-&-Basic-Server-Configuration.md)
+[01. Package Structure & Basic Server Configuration >](01.-Package-Structure-&-Basic-Server-Configuration)
