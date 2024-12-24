@@ -47,3 +47,7 @@ https://www.oracle.com/java/technologies/downloads/)
 ## We love the community!
 
 *Copyright 2025 Lycoris Cafe*
+
+---
+
+[01. Package Structure & Basic Server Configuration >](01.%20Package%20Structure%20&%20Basic%20Server%20Configuration.md)
