@@ -1,1 +1,1 @@
-footer
+Tutorial sources are available [here!](https://github.com/lycoriscafe/nexus-http-examples)
