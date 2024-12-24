@@ -4,20 +4,21 @@ Nexus HTTP is a simple lightweight library that provides an HTTP server and web 
 flexible web applications in Java. By referring to this wiki, you will be able to get to know the code to conduct and
 some usage causes.
 
-## How to refer this wiki?
+## How to refer to this wiki?
 
-- There should be a menu named `Pages` at the right corner. You can go to the target topic fom there.
-- Or, if you wish to continuous reading, you can use the navigation buttons that placed on every bottom of the pages.
+- There should be a menu named `Pages` at the right corner. You can go to the target topic from there.
+- Or, if you wish to continuous reading, you can use the navigation buttons that are placed on every bottom of the
+  pages.
 - On every page, you will see a footer with the notice `Tutorial sources are available here!`. By clicking on that, you
   can find the full source code for this tutorial.
 - Most of the time, each page will also have a link to the target source file individually.
 - The `javadoc` can be also found in `Maven Central`. By the way, some of the package level comments are missing in
-  there. So we recommend to use an IDE and import the `javadoc` there.
+  there. So we recommend using an IDE and import the `javadoc` there.
 
-> Note: Most of the time, we won't discuss the depth of the classes that can found in the library API because you can go
-> through the source codes and javadoc. We discuss the basic getting started guids only. (We know you can do it!)
+> Most of the time, we won't discuss the depth of the classes that can be found in the library API because you can go
+> through the source codes and Javadoc. We discuss the basic getting started guids only. (We know you can do it!)
 
-## Importing? It's easy!
+## Importing? It's simple!
 
 You can use the `maven central repository` page (the bellow buttons) to get the import snippets to your favorite build
 system. Here, we provided the sample snippet for `Maven`.
@@ -38,7 +39,7 @@ https://www.oracle.com/java/technologies/downloads/)
 
 ## Contribute, Bug report and Discussions...
 
-- We value your contributions! Open pull request from [here!](https://github.com/lycoriscafe/nexus-http/pulls)
+- We value your contributions! Open a pull request from [here!](https://github.com/lycoriscafe/nexus-http/pulls)
 - Did you find an issue with the library? Immediately report
   to [here!](https://github.com/LycorisCafe/nexus-http/issues)
 - Something troubling (of course, about the library)? Discuss
@@ -50,4 +51,4 @@ https://www.oracle.com/java/technologies/downloads/)
 
 ---
 
-[01. Package Structure & Basic Server Configuration >](01.%20Package%20Structure%20&%20Basic%20Server%20Configuration.md)
+[01. Package Structure & Basic Server Configuration >](01.-Package-Structure-&-Basic-Server-Configuration.md)
