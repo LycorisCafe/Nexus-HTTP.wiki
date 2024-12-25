@@ -11,7 +11,6 @@ some usage causes.
   pages.
 - On every page, you will see a footer with the notice `Tutorial sources are available here!`. By clicking on that, you
   can find the full source code for this tutorial.
-- Most of the time, each page will also have a link to the target source file individually.
 - The `javadoc` can be also found in `Maven Central`. By the way, some of the package level comments are missing in
   there. So we recommend using an IDE and import the `javadoc` there.
 
