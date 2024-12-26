@@ -4,6 +4,9 @@ Nexus HTTP is a simple lightweight library that provides an HTTP server and web 
 flexible web applications in Java. By referring to this wiki, you will be able to get to know the code to conduct and
 some usage causes.
 
+> Some features like static files serving are just name-only for this version of the API. You will be able to
+> view the `TODO` features and enhancements in [README](https://github.com/LycorisCafe/Nexus-HTTP/blob/main/README.md).
+
 ## How to refer to this wiki?
 
 - There should be a menu named `Pages` at the right corner. You can go to the target topic from there.
@@ -28,7 +31,6 @@ system. Here, we provided the sample snippet for `Maven`.
 https://www.oracle.com/java/technologies/downloads/)
 
 ```xml
-
 <dependency>
     <groupId>io.github.lycoriscafe</groupId>
     <artifactId>nexus-http</artifactId>
