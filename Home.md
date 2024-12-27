@@ -48,7 +48,7 @@ https://www.oracle.com/java/technologies/downloads/)
 
 ## We love the community!
 
-*Copyright 2025 Lycoris Cafe*
+*Copyright 2025 Lycoris Café*
 
 ---
 

@@ -4,4 +4,4 @@
 https://www.oracle.com/java/technologies/downloads/)\
 [![License](https://img.shields.io/badge/License-Apache%20v2.0-yello)](https://lycoriscafe.github.io/nexus-http/blob/main/LICENSE)
 
-*Copyright 2025 Lycoris Cafe*
+*Copyright 2025 Lycoris Café*
