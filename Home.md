@@ -5,20 +5,20 @@ flexible web applications in Java. By referring to this wiki, you will be able t
 some usage causes.
 
 > Some features like static files serving are just name-only for this version of the API. You will be able to
-> view the `TODO` features and enhancements in [README](https://github.com/LycorisCafe/Nexus-HTTP/blob/main/README.md).
+> View the `TODO` features and enhancements in [README](https://github.com/LycorisCafe/Nexus-HTTP/blob/main/README.md).
 
 ## How to refer to this wiki?
 
 - There should be a menu named `Pages` at the right corner. You can go to the target topic from there.
-- Or, if you wish to continuous reading, you can use the navigation buttons that are placed on every bottom of the
-  pages.
+- Or, if you wish to continue reading, you can use the navigation buttons that are placed on the bottom of every
+  page.
 - On every page, you will see a footer with the notice `Tutorial sources are available here!`. By clicking on that, you
   can find the full source code for this tutorial.
-- The `javadoc` can be also found in `Maven Central`. By the way, some of the package level comments are missing in
-  there. So we recommend using an IDE and import the `javadoc` there.
+- The `Javadoc` can be also found in `Maven Central`. By the way, some of the package-level comments are missing in
+  there. So we recommend using an IDE and importing the `Javadoc` there.
 
 > Most of the time, we won't discuss the depth of the classes that can be found in the library API because you can go
-> through the source codes and Javadoc. We discuss the basic getting started guids only. (We know you can do it!)
+> through the source codes and Javadoc. We discuss the basic getting started guides only. (We know you can do it!)
 
 ## Importing? It's simple!
 
@@ -34,11 +34,11 @@ https://www.oracle.com/java/technologies/downloads/)
 <dependency>
     <groupId>io.github.lycoriscafe</groupId>
     <artifactId>nexus-http</artifactId>
-    <version>1.0.0</version>
+    <version>1.0.1</version>
 </dependency>
 ```
 
-## Contribute, Bug report and Discussions...
+## Contribute, Bug Report, and Discussions...
 
 - We value your contributions! Open a pull request from [here!](https://github.com/lycoriscafe/nexus-http/pulls)
 - Did you find an issue with the library? Immediately report
